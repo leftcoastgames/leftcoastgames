@@ -1,0 +1,27 @@
+name: CI
+
+# Docs-only repos: the markdown gate (naming, links, a11y, structure)
+# and the generated docs map ARE the repo's check.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    name: check (markdown lint + docs map)
+    runs-on: [self-hosted, linux, x64]
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 tools/markdown_lint.py
+      - run: python3 tools/docs_map.py --check
+
+  secrets:
+    uses: leftcoastgames/standards/.github/workflows/secrets-scan.yml@main
+
+  standards:
+    uses: leftcoastgames/standards/.github/workflows/standards-check.yml@main
+
+  flow:
+    uses: leftcoastgames/standards/.github/workflows/flow-check.yml@main
