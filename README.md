@@ -22,11 +22,8 @@ IT professional and self-taught web/game developer.  Play my games free at [duna
 |  | [pywar](https://github.com/leftcoastgames/pywar) | experimental | Python |
 |  | [stavka](https://github.com/leftcoastgames/stavka) | experimental | TypeScript |
 |  | [chess-the-rts](https://github.com/leftcoastgames/chess-the-rts) | experimental | Rust · bevy_ecs + Godot |
-| <img src="https://raw.githubusercontent.com/leftcoastgames/kotoralike/main/docs/assets/hero.png" width="120" alt="kotoralike capture"> | [kotoralike](https://github.com/leftcoastgames/kotoralike) | experimental | GDScript · Godot |
 | <img src="https://raw.githubusercontent.com/leftcoastgames/kon-kon/main/docs/assets/hero.png" width="120" alt="kon-kon capture"> | [kon-kon](https://github.com/leftcoastgames/kon-kon) | experimental | TypeScript · Phaser 4 |
 | <img src="https://raw.githubusercontent.com/leftcoastgames/streamslop-digging-game/main/docs/assets/hero.png" width="120" alt="streamslop capture"> | [streamslop-digging-game](https://github.com/leftcoastgames/streamslop-digging-game) | experimental | GDScript · Godot |
-|  | [vector-swarm](https://github.com/leftcoastgames/vector-swarm) | experimental | docs |
-| <img src="https://raw.githubusercontent.com/leftcoastgames/sand-game-with-n-body-gravity/main/docs/assets/hero.png" width="120" alt="sand-game capture"> | [sand-game-with-n-body-gravity](https://github.com/leftcoastgames/sand-game-with-n-body-gravity) | experimental | Rust |
 |  | [standards](https://github.com/leftcoastgames/standards) | infrastructure | Python · CI |
 |  | [left-coast-games-media-agent](https://github.com/leftcoastgames/left-coast-games-media-agent) | infrastructure | JS · docker |
 |  | [home-lab](https://github.com/leftcoastgames/home-lab) | infrastructure | docker · compose |
